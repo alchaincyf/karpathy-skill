@@ -29,6 +29,8 @@ GitHub 项目 README 深度调研，<br>
 
 </div>
 
+> 🌐 **官方图文指南 & 安装速查**：[中文指南 →](https://www.huasheng.ai/skills/karpathy-skill/?utm_source=github&utm_medium=readme&utm_campaign=karpathy-skill) ｜ [English Guide →](https://www.huasheng.ai/en/skills/karpathy-skill/?utm_source=github&utm_medium=readme&utm_campaign=karpathy-skill)
+
 ---
 
 ## 效果示例
